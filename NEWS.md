@@ -1,4 +1,4 @@
-# cheese (development version)
+# cheese 0.1.4
 
 # cheese 0.1.3
 
