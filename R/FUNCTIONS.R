@@ -829,11 +829,10 @@ order_levels <-
       
       #Convert to character
       purrr::map(as.character) %>%
+      rev()
       
-      #Get cross-product for levels
-      rev() %>%
-      do.call(tidyr::expand_grid, .) %>%
-      .[rev(names(.))]
+    #Get cross-product for levels
+    sets <- do.call(tidyr::expand_grid, sets) %>% rev()
       
     sets %>%
       
