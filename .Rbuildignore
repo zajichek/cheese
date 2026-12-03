@@ -16,3 +16,4 @@
 ^revdep$
 ^CRAN-SUBMISSION$
 ^cran-comments\.md$
+^dev$
